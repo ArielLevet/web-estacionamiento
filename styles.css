@@ -128,8 +128,8 @@ h2 > span { color: var(--primary); }
 .city { color: var(--muted); font-size: 13px; margin-bottom: 27px; }
 .location-map { display: block; width: 100%; height: 240px; margin-bottom: 22px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
 .location-map:focus-visible { outline: 3px solid var(--primary); outline-offset: 5px; }
-.card-hours { display: flex; align-items: center; justify-content: space-between; gap: 15px; padding-bottom: 18px; font-size: 12px; }
-.card-hours strong { font-weight: 650; white-space: nowrap; }
+.card-hours { margin: 0; padding-bottom: 18px; color: var(--ink); font-size: 13px; font-weight: 700; text-align: left; }
+.card-hours strong { color: var(--primary); font-weight: 700; white-space: nowrap; }
 .location-button { width: 100%; justify-content: center; gap: 11px; font-size: 12px; padding-inline: 16px; }
 .maps-icon { display: grid; place-items: center; flex-shrink: 0; width: 28px; height: 28px; border-radius: 7px; color: var(--primary); background: var(--paper); }
 .maps-icon > svg { width: 21px; height: 21px; }
@@ -193,6 +193,7 @@ body.lightbox-open { overflow: hidden; }
   .contact-section { gap: 45px; }
 }
 @media (max-width: 760px) {
+  .card-hours { font-size: 12px; }
   .wrapper { width: calc(100% - 40px); }
   .site-header { min-height: 90px; padding-block: 18px; }
   .brand { gap: 9px; }
@@ -212,7 +213,6 @@ body.lightbox-open { overflow: hidden; }
   .hero-info { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; padding: 18px 0 0; border-left: 0; border-top: 1px solid var(--line); }
   .hero-info-row { flex-direction: column; align-items: center; padding: 0 12px; gap: 8px; text-align: center; }
   .hero-info-row + .hero-info-row { padding-left: 12px; border-top: 0; border-left: 1px solid var(--line); }
-  body.has-whatsapp .hero-info-contact { display: none; }
   .hero-info-row .icon { width: 17px; height: 17px; }
   .hero-info-row small { font-size: 8px; letter-spacing: .8px; margin-bottom: 7px; }
   .hero-info-row a, .hero-info-row strong { font-size: 16px; }
@@ -281,6 +281,7 @@ body.lightbox-open { overflow: hidden; }
   .contact-card { padding: 21px; }
   .location-button { font-size: 11px; gap: 10px; }
   .whatsapp-card { font-size: 11px; gap: 9px; padding-inline: 14px; }
+  .card-hours { font-size: 11px; }
 }
 @media (orientation: portrait) {
   .lightbox-stage { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: minmax(0, 1fr) 44px; gap: 12px; }
