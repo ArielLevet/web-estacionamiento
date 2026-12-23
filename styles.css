@@ -151,7 +151,7 @@ h2 > span { color: var(--primary); }
 .whatsapp-icon { display: block; flex-shrink: 0; object-fit: contain; }
 .whatsapp-card { display: flex; justify-content: center; gap: 11px; width: 100%; padding-inline: 16px; border: 1px solid var(--contact-line); font-size: 12px; }
 .whatsapp-card > .whatsapp-icon { width: 22px; height: 22px; }
-.call-button { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 44px; margin-top: 10px; padding: 11px 12px; border: 1px solid var(--contact-line); border-radius: 7px; color: var(--primary); background: transparent; font-size: 12px; line-height: 1.5; transition: background 160ms; }
+.call-button { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 54px; margin-top: 10px; padding: 11px 12px; border: 1px solid var(--contact-line); border-radius: 7px; color: var(--primary); background: transparent; font-size: 12px; line-height: 1.5; transition: background 160ms; }
 .call-button:hover { background: var(--surface); transform: translateY(-2px); }
 .call-button { flex-wrap: wrap; gap: 3px 7px; transition: background 160ms, transform 160ms; }
 .call-icon { display: inline-flex; align-items: center; }
