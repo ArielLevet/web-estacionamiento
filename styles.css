@@ -146,15 +146,17 @@ h2 > span { color: var(--primary); }
 .contact-heading .eyebrow { margin-bottom: 20px; }
 .contact-heading h2 { font-size: clamp(35px, 3.7vw, 52px); margin-bottom: 22px; }
 .contact-heading > p:last-child { max-width: 370px; margin-bottom: 0; color: var(--muted); font-size: 15px; line-height: 1.9; }
-.contact-card { min-width: 0; padding: 34px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+.contact-card { --contact-line: color-mix(in srgb, var(--primary) 45%, var(--paper)); }
+.contact-card { min-width: 0; padding: 34px; border: 1px solid var(--contact-line); border-radius: 12px; background: var(--paper); }
 .whatsapp-icon { display: block; flex-shrink: 0; object-fit: contain; }
-.whatsapp-card { display: flex; justify-content: center; gap: 11px; width: 100%; padding-inline: 16px; border: 1px solid var(--line); font-size: 12px; }
+.whatsapp-card { display: flex; justify-content: center; gap: 11px; width: 100%; padding-inline: 16px; border: 1px solid var(--contact-line); font-size: 12px; }
 .whatsapp-card > .whatsapp-icon { width: 22px; height: 22px; }
-.call-button { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 44px; margin-top: 10px; padding: 11px 12px; border: 1px solid var(--line); border-radius: 7px; color: var(--primary); background: transparent; font-size: 12px; line-height: 1.5; transition: background 160ms; }
+.call-button { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 44px; margin-top: 10px; padding: 11px 12px; border: 1px solid var(--contact-line); border-radius: 7px; color: var(--primary); background: transparent; font-size: 12px; line-height: 1.5; transition: background 160ms; }
 .call-button:hover { background: var(--surface); }
-.call-button > svg { width: 19px; height: 19px; flex-shrink: 0; }
-.call-copy { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 3px 8px; }
-.call-copy > strong { white-space: nowrap; font-weight: 650; font-variant-numeric: tabular-nums; }
+.call-button { flex-wrap: wrap; gap: 3px 7px; }
+.call-icon { display: inline-flex; align-items: center; }
+.call-icon > svg { width: 19px; height: 19px; flex-shrink: 0; }
+.call-button > strong { white-space: nowrap; font-weight: 650; font-variant-numeric: tabular-nums; }
 .site-footer { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 30px; min-height: 124px; border-top: 1px solid var(--line); }
 .site-footer .brand-symbol { width: 34px; height: 34px; }
 .site-footer .brand-name { font-size: 21px; }
