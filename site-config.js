@@ -1,8 +1,5 @@
 /* Datos editables del sitio. No requiere instalar herramientas ni compilar. */
 window.SITE_CONFIG = {
-  // Horario de atención, todos los días.
-  hours: "8 a 20 h",
-
   // Número internacional, solo dígitos, sin +, espacios ni guiones.
   // Para un celular argentino suele tener el formato 549 + área + número, sin 15.
   // Pendiente de comprar el número definitivo. Vacío: no mostrar contacto telefónico.
