@@ -1,9 +1,5 @@
 /* Datos editables del sitio. No requiere instalar herramientas ni compilar. */
 window.SITE_CONFIG = {
-  // true: portada de próxima apertura. false: sitio completo.
-  // Guardar y publicar el cambio para aplicarlo en el dominio.
-  underConstruction: false,
-
   // Horario de atención, todos los días.
   hours: "8 a 20 h",
 
