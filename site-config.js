@@ -2,10 +2,10 @@
 window.SITE_CONFIG = {
   // true: portada de próxima apertura. false: sitio completo.
   // Guardar y publicar el cambio para aplicarlo en el dominio.
-  underConstruction: true,
+  underConstruction: false,
 
-  // Horario provisional. Cuando se confirmen los días, incluirlos acá.
-  hours: "8 a 22 h",
+  // Horario de atención, todos los días.
+  hours: "8 a 20 h",
 
   // Número internacional, solo dígitos, sin +, espacios ni guiones.
   // Para un celular argentino suele tener el formato 549 + área + número, sin 15.
