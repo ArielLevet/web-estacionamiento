@@ -157,6 +157,7 @@ h2 > span { color: var(--primary); }
 .call-icon { display: inline-flex; align-items: center; }
 .call-icon > svg { width: 19px; height: 19px; flex-shrink: 0; }
 .call-button > strong { white-space: nowrap; font-weight: 650; font-variant-numeric: tabular-nums; }
+.payment-note { margin: 14px -20px 0; color: var(--muted); font-size: min(11px, calc((100vw - 72px) / 27.5)); line-height: 1.5; text-align: center; white-space: nowrap; }
 .site-footer { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 30px; min-height: 124px; border-top: 1px solid var(--line); }
 .site-footer .brand-symbol { width: 34px; height: 34px; }
 .site-footer .brand-name { font-size: 21px; }
