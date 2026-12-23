@@ -59,8 +59,8 @@ p, h1, h2 { margin-top: 0; }
 .button-outline:hover { background: var(--surface); }
 .button-accent { background: var(--accent); color: var(--ink); }
 .button-accent:hover { background: var(--accent-hover); }
-.button-dark { background: var(--primary); color: var(--paper); }
-.button-dark:hover { background: var(--primary-hover); }
+.button-dark { background: color-mix(in srgb, var(--primary) 75%, var(--ink)); color: var(--paper); }
+.button-dark:hover { background: var(--ink); }
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) 330px; align-items: center; gap: 70px; padding-top: 54px; padding-bottom: 50px; }
 .eyebrow { margin: 0 0 22px; font-size: 10px; font-weight: 700; line-height: 1.6; letter-spacing: 1.8px; }
 .airport-service { display: flex; align-items: center; gap: 10px; width: fit-content; max-width: 100%; margin: 0 0 24px; color: var(--primary); font-size: 16px; font-weight: 700; line-height: 1.4; filter: drop-shadow(0 2px 4px var(--accent)); }
@@ -131,7 +131,7 @@ h2 > span { color: var(--primary); }
 .card-hours { margin: 0; padding-bottom: 18px; color: var(--ink); font-size: 13px; font-weight: 700; text-align: left; }
 .card-hours strong { color: var(--primary); font-weight: 700; white-space: nowrap; }
 .location-button { width: 100%; justify-content: center; gap: 11px; font-size: 12px; padding-inline: 16px; }
-.maps-icon { display: grid; place-items: center; flex-shrink: 0; width: 28px; height: 28px; border-radius: 7px; color: var(--primary); background: var(--paper); }
+.maps-icon { display: grid; place-items: center; flex-shrink: 0; width: 28px; height: 28px; border-radius: 7px; color: color-mix(in srgb, var(--primary) 75%, var(--ink)); background: var(--paper); }
 .maps-icon > svg { width: 21px; height: 21px; }
 .contact-section { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 100px; padding-block: 74px; }
 .contact-heading .eyebrow { margin-bottom: 20px; }
