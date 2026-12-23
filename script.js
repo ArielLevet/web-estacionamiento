@@ -2,15 +2,6 @@
   "use strict";
 
   const config = window.SITE_CONFIG || {};
-  // La portada es la vista inicial: mientras esté activa, solo se configura el contacto.
-  // El sitio completo (fotos, mapa) queda en el <template> sin cargarse.
-  const underConstruction = config.underConstruction !== false;
-  const siteContent = document.getElementById("site-content");
-  if (!underConstruction && siteContent) {
-    document.getElementById("coming-soon")?.remove();
-    siteContent.replaceWith(siteContent.content.cloneNode(true));
-  }
-
   const year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
 
@@ -37,12 +28,7 @@
       if (number) number.textContent = phoneLabel;
       link.hidden = false;
     });
-    document.querySelectorAll("[data-contact]").forEach((element) => {
-      element.hidden = false;
-    });
   }
-
-  if (underConstruction) return;
 
   // Solo se admiten imágenes locales o URLs HTTP(S).
   const imageUrl = (value) => {
@@ -69,7 +55,11 @@
   const galleryHint = document.getElementById("gallery-hint");
   const galleryCount = document.getElementById("gallery-count");
   const dialog = document.getElementById("lightbox");
-  if (!photos.length || !gallery || !dialog) return;
+  if (!gallery || !dialog) return;
+  if (!photos.length) {
+    if (empty) empty.hidden = false;
+    return;
+  }
 
   const largeImage = document.getElementById("lightbox-image");
   const counter = document.getElementById("lightbox-counter");
