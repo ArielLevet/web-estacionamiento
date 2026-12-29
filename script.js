@@ -18,6 +18,11 @@
     document.querySelectorAll("[data-whatsapp]").forEach((link) => {
       link.href = whatsappUrl;
       link.hidden = false;
+      // Conversión "Contacto" de Google Ads. El enlace abre otra pestaña,
+      // así que no hace falta demorar la navegación para enviar el aviso.
+      link.addEventListener("click", () => {
+        window.gtag?.("event", "conversion", { send_to: "AW-18573169042/ugrlCP28ldcdEJKjsJhF" });
+      });
     });
     document.body.classList.add("has-whatsapp");
     const phoneLabel = `+${phone.replace(/^549(341)(\d{3})(\d{4})$/, "54 9 $1 $2-$3")}`;
