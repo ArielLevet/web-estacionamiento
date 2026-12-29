@@ -61,7 +61,7 @@ p, h1, h2 { margin-top: 0; }
 .button-accent:hover { background: var(--accent-hover); }
 .button-dark { background: color-mix(in srgb, var(--primary) 75%, var(--ink)); color: var(--paper); }
 .button-dark:hover { background: var(--ink); }
-.hero { display: grid; grid-template-columns: minmax(0, 1fr) 330px; align-items: center; gap: 70px; padding-top: 54px; padding-bottom: 50px; }
+.hero { --side: 330px; --hero-gap: 70px; display: grid; grid-template-columns: minmax(0, 1fr) var(--side); align-items: center; gap: var(--hero-gap); padding-top: 54px; padding-bottom: 50px; }
 .eyebrow { margin: 0 0 22px; font-size: 10px; font-weight: 700; line-height: 1.6; letter-spacing: 1.8px; }
 .airport-service { display: flex; align-items: center; gap: 10px; width: fit-content; max-width: 100%; margin: 0 0 24px; color: var(--primary); font-size: 16px; font-weight: 700; line-height: 1.4; filter: drop-shadow(0 2px 4px var(--accent)); }
 .airport-service > svg { width: 24px; height: 24px; flex-shrink: 0; transform: rotate(35deg); }
@@ -71,9 +71,9 @@ p, h1, h2 { margin-top: 0; }
 .opening-note { margin-left: 6px; padding-left: 16px; border-left: 1px solid var(--line); color: var(--ink); }
 h1 { margin-bottom: 20px; font-size: clamp(42px, 4.4vw, 62px); font-weight: 720; letter-spacing: -2.2px; line-height: 1.08; }
 h1 > span { color: var(--primary); }
-/* Escritorio: el anuncio va contra el borde derecho del texto de la portada */
+/* Escritorio: el anuncio va contra el borde derecho de la página, por encima de la columna lateral */
 @media (min-width: 761px) {
-  .airport-service { width: 100%; }
+  .airport-service { width: calc(100% + var(--side) + var(--hero-gap)); max-width: none; }
   .opening-note { margin-left: auto; padding-left: 0; border-left: 0; }
 }
 .hero-description { color: var(--muted); font-size: 15px; line-height: 1.8; margin-bottom: 22px; }
@@ -202,7 +202,7 @@ body.lightbox-open { overflow: hidden; }
   .site-header { gap: 18px; }
   .site-header .brand-name { font-size: 20px; }
   .main-nav { gap: 16px; font-size: 12px; }
-  .hero { grid-template-columns: minmax(0, 1fr) 245px; gap: 35px; }
+  .hero { --side: 245px; --hero-gap: 35px; }
   h1 { font-size: clamp(38px, 4.8vw, 54px); letter-spacing: -2px; }
   .gallery, .gallery-empty { grid-auto-rows: 215px; gap: 12px; }
   .gallery-placeholder-main { padding: 24px; }
