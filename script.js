@@ -11,6 +11,12 @@
     });
   }
 
+  // Conversión "Contacto" de Google Ads (botones de WhatsApp y de llamada).
+  // Ninguno abandona la página, así que no hace falta demorar el enlace.
+  const trackContact = () => {
+    window.gtag?.("event", "conversion", { send_to: "AW-18573169042/ugrlCP28ldcdEJKjsJhF" });
+  };
+
   const phone = String(config.whatsappNumber || "").trim();
   if (/^[1-9]\d{7,14}$/.test(phone)) {
     const message = config.whatsappMessage || "Hola, quisiera consultar por Estacionamiento Newbery.";
@@ -18,11 +24,7 @@
     document.querySelectorAll("[data-whatsapp]").forEach((link) => {
       link.href = whatsappUrl;
       link.hidden = false;
-      // Conversión "Contacto" de Google Ads. El enlace abre otra pestaña,
-      // así que no hace falta demorar la navegación para enviar el aviso.
-      link.addEventListener("click", () => {
-        window.gtag?.("event", "conversion", { send_to: "AW-18573169042/ugrlCP28ldcdEJKjsJhF" });
-      });
+      link.addEventListener("click", trackContact);
     });
     document.body.classList.add("has-whatsapp");
     const phoneLabel = `+${phone.replace(/^549(341)(\d{3})(\d{4})$/, "54 9 $1 $2-$3")}`;
@@ -32,6 +34,7 @@
       const number = link.querySelector("[data-phone-number]");
       if (number) number.textContent = phoneLabel;
       link.hidden = false;
+      link.addEventListener("click", trackContact);
     });
   }
 
